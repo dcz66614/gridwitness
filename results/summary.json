@@ -1,0 +1,1060 @@
+{
+  "pilot": {
+    "assets": 48,
+    "determinable": 48,
+    "mismatch": 1,
+    "match": 47,
+    "indeterminate": 0,
+    "fetch_error": 0,
+    "mismatch_pct": 2.08,
+    "cluster_se_pp": 2.08,
+    "items": 4,
+    "items_with_mismatch": 1,
+    "items_with_mismatch_pct": 25.0
+  },
+  "pooled": {
+    "assets": 850,
+    "determinable": 850,
+    "mismatch": 30,
+    "match": 820,
+    "indeterminate": 0,
+    "fetch_error": 0,
+    "mismatch_pct": 3.53,
+    "cluster_se_pp": 0.79,
+    "items": 50,
+    "items_with_mismatch": 15,
+    "items_with_mismatch_pct": 30.0
+  },
+  "by_pipeline": {
+    "earthsearch-c1": {
+      "assets": 275,
+      "determinable": 275,
+      "mismatch": 0,
+      "match": 275,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 15,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "earthsearch-legacy": {
+      "assets": 240,
+      "determinable": 240,
+      "mismatch": 30,
+      "match": 210,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 12.5,
+      "cluster_se_pp": 0.0,
+      "items": 15,
+      "items_with_mismatch": 15,
+      "items_with_mismatch_pct": 100.0
+    },
+    "earthsearch-pre-c1": {
+      "assets": 90,
+      "determinable": 90,
+      "mismatch": 0,
+      "match": 90,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "planetary-computer": {
+      "assets": 245,
+      "determinable": 245,
+      "mismatch": 0,
+      "match": 245,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 15,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    }
+  },
+  "by_pipeline_window": {
+    "earthsearch-c1|2020": {
+      "assets": 90,
+      "determinable": 90,
+      "mismatch": 0,
+      "match": 90,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "earthsearch-c1|2023": {
+      "assets": 90,
+      "determinable": 90,
+      "mismatch": 0,
+      "match": 90,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "earthsearch-c1|2026": {
+      "assets": 95,
+      "determinable": 95,
+      "mismatch": 0,
+      "match": 95,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|2020": {
+      "assets": 80,
+      "determinable": 80,
+      "mismatch": 10,
+      "match": 70,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 12.5,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 5,
+      "items_with_mismatch_pct": 100.0
+    },
+    "earthsearch-legacy|2023": {
+      "assets": 80,
+      "determinable": 80,
+      "mismatch": 10,
+      "match": 70,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 12.5,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 5,
+      "items_with_mismatch_pct": 100.0
+    },
+    "earthsearch-legacy|2026": {
+      "assets": 80,
+      "determinable": 80,
+      "mismatch": 10,
+      "match": 70,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 12.5,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 5,
+      "items_with_mismatch_pct": 100.0
+    },
+    "earthsearch-pre-c1|2022": {
+      "assets": 90,
+      "determinable": 90,
+      "mismatch": 0,
+      "match": 90,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "planetary-computer|2020": {
+      "assets": 80,
+      "determinable": 80,
+      "mismatch": 0,
+      "match": 80,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "planetary-computer|2023": {
+      "assets": 80,
+      "determinable": 80,
+      "mismatch": 0,
+      "match": 80,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    },
+    "planetary-computer|2026": {
+      "assets": 85,
+      "determinable": 85,
+      "mismatch": 0,
+      "match": 85,
+      "indeterminate": 0,
+      "fetch_error": 0,
+      "mismatch_pct": 0.0,
+      "cluster_se_pp": 0.0,
+      "items": 5,
+      "items_with_mismatch": 0,
+      "items_with_mismatch_pct": 0.0
+    }
+  },
+  "by_asset": {
+    "earthsearch-c1|aot": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|blue": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|cloud": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|coastal": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|green": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|nir": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|nir08": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|nir09": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|preview": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|red": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|rededge1": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|rededge2": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|rededge3": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|scl": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|snow": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|swir16": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|swir22": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|visual": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-c1|wvp": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|aot": {
+      "determinable": 15,
+      "mismatch": 15,
+      "mismatch_pct": 100.0
+    },
+    "earthsearch-legacy|blue": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|coastal": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|green": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|nir": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|nir08": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|nir09": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|red": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|rededge1": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|rededge2": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|rededge3": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|scl": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|swir16": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|swir22": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|visual": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-legacy|wvp": {
+      "determinable": 15,
+      "mismatch": 15,
+      "mismatch_pct": 100.0
+    },
+    "earthsearch-pre-c1|aot": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|blue": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|cloud": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|coastal": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|green": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|nir": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|nir08": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|nir09": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|red": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|rededge1": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|rededge2": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|rededge3": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|scl": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|snow": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|swir16": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|swir22": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|visual": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "earthsearch-pre-c1|wvp": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|AOT": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B01": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B02": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B03": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B04": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B05": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B06": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B07": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B08": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B09": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B11": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B12": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|B8A": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|SCL": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|WVP": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|preview": {
+      "determinable": 5,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    },
+    "planetary-computer|visual": {
+      "determinable": 15,
+      "mismatch": 0,
+      "mismatch_pct": 0.0
+    }
+  },
+  "mismatch_signatures": [
+    {
+      "pipeline": "earthsearch-legacy",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "count": 15
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "count": 15
+    }
+  ],
+  "manski_fetch_error_pct": [
+    3.53,
+    3.53
+  ],
+  "bytes_read_total": 13860321,
+  "meta": {
+    "mode": "main",
+    "seed": 20261225,
+    "frame": [
+      {
+        "pipeline": "earthsearch-legacy",
+        "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+        "number_matched": 718021,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-legacy",
+        "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+        "number_matched": 370340,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-legacy",
+        "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+        "number_matched": 302656,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-c1",
+        "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+        "number_matched": 356462,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-c1",
+        "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+        "number_matched": 368814,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-c1",
+        "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+        "number_matched": 305602,
+        "page": 100
+      },
+      {
+        "pipeline": "earthsearch-pre-c1",
+        "window": "2022-12-01T00:00:00Z/2022-12-31T00:00:00Z",
+        "number_matched": 2055,
+        "page": 100
+      },
+      {
+        "pipeline": "planetary-computer",
+        "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+        "number_matched": null,
+        "page": 100
+      },
+      {
+        "pipeline": "planetary-computer",
+        "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+        "number_matched": null,
+        "page": 100
+      },
+      {
+        "pipeline": "planetary-computer",
+        "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+        "number_matched": null,
+        "page": 100
+      }
+    ],
+    "jobs": 850,
+    "elapsed_s": 85.1,
+    "fetched_at_unix": 1798162238
+  },
+  "examples_mismatch": [
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56GKA_20200629_1_L2A",
+      "datetime": "2020-06-29T23:57:59.937000Z",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        199980,
+        0,
+        -20,
+        5600020
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/G/KA/2020/6/S2B_56GKA_20200629_1_L2A/AOT.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [1830, 1830]",
+        "scale declared (20.0, 20.0) vs actual (60.0, 60.0)"
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "actual_scale": [
+        60.0,
+        60.0
+      ],
+      "actual_origin": [
+        199980.0,
+        5600020.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56GKA_20200629_1_L2A",
+      "datetime": "2020-06-29T23:57:59.937000Z",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        199980,
+        0,
+        -20,
+        5600020
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/G/KA/2020/6/S2B_56GKA_20200629_1_L2A/WVP.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [10980, 10980]",
+        "scale declared (20.0, 20.0) vs actual (10.0, 10.0)"
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "actual_scale": [
+        10.0,
+        10.0
+      ],
+      "actual_origin": [
+        199980.0,
+        5600020.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56HNE_20200629_0_L2A",
+      "datetime": "2020-06-29T23:56:51.416000Z",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        499980,
+        0,
+        -20,
+        6000040
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/H/NE/2020/6/S2B_56HNE_20200629_0_L2A/AOT.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [1830, 1830]",
+        "scale declared (20.0, 20.0) vs actual (60.0, 60.0)"
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "actual_scale": [
+        60.0,
+        60.0
+      ],
+      "actual_origin": [
+        499980.0,
+        6000040.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56HNE_20200629_0_L2A",
+      "datetime": "2020-06-29T23:56:51.416000Z",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        499980,
+        0,
+        -20,
+        6000040
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/H/NE/2020/6/S2B_56HNE_20200629_0_L2A/WVP.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [10980, 10980]",
+        "scale declared (20.0, 20.0) vs actual (10.0, 10.0)"
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "actual_scale": [
+        10.0,
+        10.0
+      ],
+      "actual_origin": [
+        499980.0,
+        6000040.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_55GGM_20200629_0_L2A",
+      "datetime": "2020-06-29T23:58:57.581000Z",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        699960,
+        0,
+        -20,
+        5200000
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/G/GM/2020/6/S2B_55GGM_20200629_0_L2A/AOT.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [1830, 1830]",
+        "scale declared (20.0, 20.0) vs actual (60.0, 60.0)"
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "actual_scale": [
+        60.0,
+        60.0
+      ],
+      "actual_origin": [
+        699960.0,
+        5200000.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_55GGM_20200629_0_L2A",
+      "datetime": "2020-06-29T23:58:57.581000Z",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        699960,
+        0,
+        -20,
+        5200000
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/G/GM/2020/6/S2B_55GGM_20200629_0_L2A/WVP.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [10980, 10980]",
+        "scale declared (20.0, 20.0) vs actual (10.0, 10.0)"
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "actual_scale": [
+        10.0,
+        10.0
+      ],
+      "actual_origin": [
+        699960.0,
+        5200000.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56GLU_20200629_0_L2A",
+      "datetime": "2020-06-29T23:58:25.617000Z",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        300000,
+        0,
+        -20,
+        5400040
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/G/LU/2020/6/S2B_56GLU_20200629_0_L2A/AOT.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [1830, 1830]",
+        "scale declared (20.0, 20.0) vs actual (60.0, 60.0)"
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "actual_scale": [
+        60.0,
+        60.0
+      ],
+      "actual_origin": [
+        300000.0,
+        5400040.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56GLU_20200629_0_L2A",
+      "datetime": "2020-06-29T23:58:25.617000Z",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        300000,
+        0,
+        -20,
+        5400040
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/G/LU/2020/6/S2B_56GLU_20200629_0_L2A/WVP.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [10980, 10980]",
+        "scale declared (20.0, 20.0) vs actual (10.0, 10.0)"
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "actual_scale": [
+        10.0,
+        10.0
+      ],
+      "actual_origin": [
+        300000.0,
+        5400040.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56HKF_20200629_0_L2A",
+      "datetime": "2020-06-29T23:56:47.069000Z",
+      "asset": "aot",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        199980,
+        0,
+        -20,
+        6100000
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/H/KF/2020/6/S2B_56HKF_20200629_0_L2A/AOT.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [1830, 1830]",
+        "scale declared (20.0, 20.0) vs actual (60.0, 60.0)"
+      ],
+      "actual_shape": [
+        1830,
+        1830
+      ],
+      "actual_scale": [
+        60.0,
+        60.0
+      ],
+      "actual_origin": [
+        199980.0,
+        6100000.0
+      ]
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "collection": "sentinel-2-l2a",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "item": "S2B_56HKF_20200629_0_L2A",
+      "datetime": "2020-06-29T23:56:47.069000Z",
+      "asset": "wvp",
+      "declared_shape": [
+        5490,
+        5490
+      ],
+      "declared_transform": [
+        20,
+        0,
+        199980,
+        0,
+        -20,
+        6100000
+      ],
+      "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/56/H/KF/2020/6/S2B_56HKF_20200629_0_L2A/WVP.tif",
+      "bytes_read": 16384,
+      "class": "mismatch",
+      "reasons": [
+        "shape declared [5490, 5490] vs actual [10980, 10980]",
+        "scale declared (20.0, 20.0) vs actual (10.0, 10.0)"
+      ],
+      "actual_shape": [
+        10980,
+        10980
+      ],
+      "actual_scale": [
+        10.0,
+        10.0
+      ],
+      "actual_origin": [
+        199980.0,
+        6100000.0
+      ]
+    }
+  ]
+}

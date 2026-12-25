@@ -1,0 +1,69 @@
+{
+  "mode": "main",
+  "seed": 20261225,
+  "frame": [
+    {
+      "pipeline": "earthsearch-legacy",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": 718021,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+      "number_matched": 370340,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+      "number_matched": 302656,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": 356462,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+      "number_matched": 368814,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+      "number_matched": 305602,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "window": "2022-12-01T00:00:00Z/2022-12-31T00:00:00Z",
+      "number_matched": 2055,
+      "page": 100
+    },
+    {
+      "pipeline": "planetary-computer",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": null,
+      "page": 100
+    },
+    {
+      "pipeline": "planetary-computer",
+      "window": "2023-06-01T00:00:00Z/2023-06-30T00:00:00Z",
+      "number_matched": null,
+      "page": 100
+    },
+    {
+      "pipeline": "planetary-computer",
+      "window": "2026-12-01T00:00:00Z/2026-12-25T00:00:00Z",
+      "number_matched": null,
+      "page": 100
+    }
+  ],
+  "jobs": 850,
+  "elapsed_s": 85.1,
+  "fetched_at_unix": 1798162238
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "pilot",
+  "seed": 9201,
+  "frame": [
+    {
+      "pipeline": "earthsearch-legacy",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": 718021,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": 356462,
+      "page": 100
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "window": "2022-12-01T00:00:00Z/2022-12-31T00:00:00Z",
+      "number_matched": 2055,
+      "page": 100
+    },
+    {
+      "pipeline": "planetary-computer",
+      "window": "2020-06-01T00:00:00Z/2020-06-30T00:00:00Z",
+      "number_matched": null,
+      "page": 100
+    }
+  ],
+  "jobs": 48,
+  "elapsed_s": 16.3,
+  "fetched_at_unix": 1798162171
+}

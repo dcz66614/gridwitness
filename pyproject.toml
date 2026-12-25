@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grid-witness"
+version = "0.1.0"
+description = "Witness STAC asset grid declarations against GeoTIFF headers"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+grid-witness = "grid_witness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

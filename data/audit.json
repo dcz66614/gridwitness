@@ -1,0 +1,327 @@
+{
+  "seed": 9203,
+  "n": 40,
+  "agree": 40,
+  "rows": [
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56GKA_20200629_1_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56GKA_20200629_1_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56HNE_20200629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56HNE_20200629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_55GGM_20200629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_55GGM_20200629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56GLU_20200629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56GLU_20200629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56HKF_20200629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_56HKF_20200629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56GMV_20230629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56GMV_20230629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_55HGT_20230629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_55HGT_20230629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56JNM_20230629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56JNM_20230629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56GLT_20230629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_56GLT_20230629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_55HGU_20230629_0_L2A",
+      "asset": "aot",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [1830, 1830] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2A_55HGU_20230629_0_L2A",
+      "asset": "wvp",
+      "class": "mismatch",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [10980, 10980] census=mismatch second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_52CEA_20261224_0_L2A",
+      "asset": "scl",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56JPR_20200824T154159",
+      "asset": "B06",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "item": "S2A_T29TQJ_20221205T112439_L2A",
+      "asset": "green",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "item": "S2A_T30UYE_20221205T112439_L2A",
+      "asset": "cloud",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "item": "S2A_T29SPA_20221205T112439_L2A",
+      "asset": "cloud",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T51CVM_20261224T225601_L2A",
+      "asset": "blue",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T56GLT_20200629T235558_L2A",
+      "asset": "nir08",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56HMD_20200824T154130",
+      "asset": "B11",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56HMD_20200824T154130",
+      "asset": "B8A",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56HKE_20201027T081114",
+      "asset": "visual",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T52CES_20261224T225601_L2A",
+      "asset": "swir16",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2A_T56JNL_20230629T235422_L2A",
+      "asset": "red",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-pre-c1",
+      "item": "S2A_T29SPA_20221205T112439_L2A",
+      "asset": "rededge2",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56JPR_20200824T154159",
+      "asset": "WVP",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T52CES_20261224T225601_L2A",
+      "asset": "visual",
+      "class": "match",
+      "agree": true,
+      "note": "declared [10980, 10980] actual [10980, 10980] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T56HLB_20200629T235558_L2A",
+      "asset": "rededge1",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "planetary-computer",
+      "item": "S2B_MSIL2A_20200629T235249_R130_T56JPR_20200824T154159",
+      "asset": "B05",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-legacy",
+      "item": "S2B_52CEA_20261224_0_L2A",
+      "asset": "nir09",
+      "class": "match",
+      "agree": true,
+      "note": "declared [1830, 1830] actual [1830, 1830] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T56JLL_20200629T235247_L2A",
+      "asset": "rededge1",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    },
+    {
+      "pipeline": "earthsearch-c1",
+      "item": "S2B_T52CES_20261224T225601_L2A",
+      "asset": "aot",
+      "class": "match",
+      "agree": true,
+      "note": "declared [5490, 5490] actual [5490, 5490] census=match second-parser-agrees=True"
+    }
+  ]
+}

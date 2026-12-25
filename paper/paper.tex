@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\title{GridWitness: a legacy Sentinel-2 STAC pipeline declares grids its files do not have}
+\author{GridWitness project}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+STAC clients are invited to trust asset-level \texttt{proj:shape} and
+\texttt{proj:transform} declarations instead of opening imagery files.
+We witness those declarations against GeoTIFF headers, Range-reading
+16~KiB per asset, across four Sentinel-2 L2A producer pipelines in two
+catalogs (50 items, 850 determinable assets).
+30 assets (3.53\%) declare a grid
+their file does not have. Every mismatch sits in one pipeline: Earth
+Search's legacy \texttt{sentinel-2-l2a} (30/240 = 12.50\%, 15/15 items),
+where \texttt{aot} declares $5490\times5490$ at 20~m but the file is
+$1830\times1830$ at 60~m, and \texttt{wvp} declares $5490\times5490$ at
+20~m but the file is $10980\times10980$ at 10~m. The successor
+collections and Planetary Computer show zero mismatches in sample. This
+is one two-asset template defect replicated per item in a superseded
+collection, not a global STAC rate; we ship the witness as a
+stdlib-only CLI so any catalog can check itself.
+\end{abstract}
+
+\section{Why declarations need a witness}
+The STAC Projection Extension \cite{proj} defines \texttt{proj:shape}
+(rows, cols) and \texttt{proj:transform} so clients can build virtual
+layers without opening assets. Schema validators and linters such as
+stac-check \cite{staccheck} verify field types and link responses, not
+agreement with the file. A wrong declaration therefore passes every
+gate while silently misplacing resampling and window calculations for
+clients that trust it.
+
+\section{Method}
+Definitions were frozen before the main sample (SPEC\_FREEZE.md).
+Frame: the four Sentinel-2 L2A pipelines that publish asset-level
+\texttt{proj:shape} on https GeoTIFF assets --- Earth Search
+\texttt{sentinel-2-l2a} (legacy), \texttt{sentinel-2-c1-l2a},
+\texttt{sentinel-2-pre-c1-l2a}, and Planetary Computer
+\texttt{sentinel-2-l2a}. Other collections checked (Landsat, Copernicus
+DEM, NAIP, Sentinel-1 GRD, MODIS) publish no asset-level declaration
+and are out of frame, not counted as matches. A 48-asset pilot was
+48/48 determinable with one mismatch. Main sample: calendar windows
+2020-06, 2023-06, 2026-12 (2022-12 for pre-c1), five seeded items per
+window from the first search page, all determinable assets per item.
+Mismatch means declared shape, scale, or origin disagrees with the
+header beyond tolerance; fetch errors leave the denominator and are
+Manski-bounded. Item-level declarations are never classified.
+
+\section{Results}
+\begin{table}[h]\small
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+pipeline & items & assets & mismatch & \% & items affected\\
+\midrule
+earthsearch-c1 & 15 & 275 & 0 & 0.00 & 0/15\\
+earthsearch-legacy & 15 & 240 & 30 & 12.50 & 15/15\\
+earthsearch-pre-c1 & 5 & 90 & 0 & 0.00 & 0/5\\
+planetary-computer & 15 & 245 & 0 & 0.00 & 0/15\\
+\bottomrule
+\end{tabular}
+\caption{Mismatch by pipeline. Pooled 30/850 = 3.53\%,
+item-clustered descriptive SE 0.79 pp; fetch-error
+Manski bounds 3.53--3.53\%.}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.82\textwidth]{../figures/fig1_by_pipeline.pdf}
+\caption{Mismatch share by pipeline; only the legacy pipeline is nonzero.}
+\end{figure}
+
+The mismatch decomposes completely: 2 distinct
+signatures, both in the legacy pipeline, present in every sampled
+legacy item and every sampled window (2020, 2023, 2026), i.e.\ a
+template defect replicated per item. A second, independent header
+parser re-read a seeded sample and agreed on
+40/40 records. Planetary Computer
+resamples AOT/WVP to the declared 10~m grid, and Earth Search's
+Collection-1 pipelines store them at the declared 20~m; only the legacy
+pipeline's files sit on different grids from its declarations
+(60~m and 10~m respectively, the native Sen2Cor auxiliary grids).
+
+\section{Decomposition}
+\begin{table}[h]\small
+\centering
+\begin{tabular}{llllr}
+\toprule
+pipeline & asset & declared & actual & count\\
+\midrule
+earthsearch-legacy & aot & [5490, 5490] & [1830, 1830] & 15\\
+earthsearch-legacy & wvp & [5490, 5490] & [10980, 10980] & 15\\
+\bottomrule
+\end{tabular}
+\caption{All mismatch signatures. Two signatures explain every mismatch.}
+\end{table}
+
+By calendar window, the legacy pipeline mismatches in 2020-06, 2023-06
+and 2026-12 alike (two assets in each of five items per window), while
+the Collection-1 and Planetary Computer pipelines match in all three
+windows and pre-c1 matches in 2022-12. The defect is therefore neither
+recent nor transient within the sampled archive; it is a property of
+how that pipeline stamps auxiliary-layer declarations. Conversely, the
+zero counts elsewhere are sample zeros (275, 245 and 90 assets), not
+proof of perfection: a Wilson upper bound on a zero of 275 is about
+1.4\%, and rarer or asset-specific defects could hide below that.
+
+What would a trusting client compute? For \texttt{aot} it would plan a
+20~m window over a 60~m raster, overestimating pixel count ninefold;
+for \texttt{wvp} it would plan 20~m over a 10~m raster, underestimating
+fourfold. Origin and extent still agree, so footprint-level checks do
+not catch this; only the grid does. That asymmetry is why the witness
+compares shape, scale and origin together rather than bbox alone.
+
+\section{The witness tool}
+\texttt{grid-witness} takes a STAC item (file or https URL), selects
+assets carrying an asset-level \texttt{proj:shape} on an https GeoTIFF
+href, Range-reads the first 16~KiB of each, and parses the first IFD
+(classic TIFF and BigTIFF, either byte order; ModelPixelScale,
+ModelTiepoint and ModelTransformation tags). Classification is a pure
+function: shape disagreement, or scale/origin disagreement beyond
+tolerance, is a mismatch; rotated declarations are indeterminate
+unless shape already disagrees; parse and network failures fail closed
+as fetch errors, never as matches. Exit code 1 signals at least one
+mismatch, 0 all-match, 2 nothing determinable, so the tool drops into
+catalog CI as a gate. Planetary Computer assets are signed through its
+public SAS endpoint with per-container token caching. The measurement
+scripts reuse the same core classifier as the CLI, so the paper's
+numbers and the shipped tool cannot drift apart; unit tests cover
+byte orders, BigTIFF, truncated headers, and each classification branch.
+
+\section{Related work}
+Generators such as rio-stac stamp declarations from the file they open,
+so their output is correct by construction; the defect class here
+arises when declarations are templated per collection rather than read
+per asset, as auxiliary layers with non-standard grids invite.
+Validators check schema and link liveness. Consumers such as GDAL's
+STAC support and virtual-layer builders are precisely the trusting
+party. To our knowledge (targeted search, 2026-12-25) no published
+measurement witnesses declaration against header across producer
+pipelines; we claim that increment only, scoped to Sentinel-2 L2A.
+
+\section{Limitations}
+One sensor/product family and four pipelines; no global STAC rate is
+claimed. Within-window sampling uses the first search page
+(convenience frame), so rates are sample descriptions, not population
+estimates. The legacy collection is superseded upstream by
+\texttt{sentinel-2-c1-l2a}; the practical advice is to prefer the
+successor and to witness declarations before trusting them. We do not
+claim imagery is unusable or that any specific client fails.
+
+\section{Conclusion}
+Declaration-versus-file witnessing is cheap (16~KiB per asset) and
+catches a defect class schema validation cannot. GridWitness ships as
+a stdlib-only CLI (exit 1 on mismatch) with the frozen definitions,
+records, and analysis needed to reproduce every number here.
+
+\begin{thebibliography}{9}
+\bibitem{proj} STAC Projection Extension specification.
+\url{https://github.com/stac-extensions/projection} (read 2026-12-25).
+\bibitem{staccheck} stac-check: STAC linting and validation tool.
+\url{https://pypi.org/project/stac_check/} (read 2026-12-25).
+\bibitem{earthsearch} Element 84 Earth Search STAC API.
+\url{https://earth-search.aws.element84.com/v1} (read 2026-12-25).
+\bibitem{pc} Microsoft Planetary Computer STAC API.
+\url{https://planetarycomputer.microsoft.com/api/stac/v1} (read 2026-12-25).
+\end{thebibliography}
+\end{document}
